@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SM Asia Corporation Co.,Ltd | Enterprise Technology & ELV Solutions</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .hero-pattern {
+            background-color: #0b1120;
+            background-image: radial-gradient(circle at 20% 30%, rgba(29, 78, 216, 0.25) 0%, transparent 45%),
+                              radial-gradient(circle at 80% 70%, rgba(220, 38, 38, 0.18) 0%, transparent 45%);
+        }
+        .card-hover { transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); }
+        .card-hover:hover { transform: translateY(-6px); box-shadow: 0 20px 25px -5px rgba(15, 23, 42, 0.08), 0 8px 10px -6px rgba(15, 23, 42, 0.04); }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-blue-600 selection:text-white">
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-24 flex items-center justify-between">
+            <!-- Exact Matched SM Asia Logo -->
+            <a href="#" class="flex items-center group">
+                <svg width="215" height="72" viewBox="0 0 260 95" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="redGrad1" x1="40" y1="50" x2="105" y2="10" gradientUnits="userSpaceOnUse">
+                            <stop offset="0%" stop-color="#D91E18"/>
+                            <stop offset="75%" stop-color="#E62E25"/>
+                            <stop offset="100%" stop-color="#F28B82" stop-opacity="0.2"/>
+                        </linearGradient>
+                        <linearGradient id="redGrad2" x1="165" y1="32" x2="105" y2="75" gradientUnits="userSpaceOnUse">
+                            <stop offset="0%" stop-color="#D91E18"/>
+                            <stop offset="75%" stop-color="#E62E25"/>
+                            <stop offset="100%" stop-color="#F28B82" stop-opacity="0.2"/>
+                        </linearGradient>
+                        <linearGradient id="blueGrad1" x1="175" y1="22" x2="75" y2="35" gradientUnits="userSpaceOnUse">
+                            <stop offset="0%" stop-color="#0056B3"/>
+                            <stop offset="70%" stop-color="#1A73E8"/>
+                            <stop offset="100%" stop-color="#8AB4F8" stop-opacity="0.2"/>
+                        </linearGradient>
+                        <linearGradient id="blueGrad2" x1="42" y1="62" x2="138" y2="50" gradientUnits="userSpaceOnUse">
+                            <stop offset="0%" stop-color="#0056B3"/>
+                            <stop offset="70%" stop-color="#1A73E8"/>
+                            <stop offset="100%" stop-color="#8AB4F8" stop-opacity="0.2"/>
+                        </linearGradient>
+                    </defs>
+
+                    <!-- Top Blue Swoosh -->
+                    <path d="M72 34C95 16 146 8 172 15C178 17 179 23 175 28C173 21 168 18 158 17C134 15 95 23 72 34Z" fill="url(#blueGrad1)"/>
+                    
+                    <!-- Left Red Swoosh -->
+                    <path d="M108 11C72 20 46 36 51 50C54 56 68 55 82 53C66 52 59 48 61 40C64 28 84 19 108 11Z" fill="url(#redGrad1)"/>
+                    
+                    <!-- Right Red Swoosh -->
+                    <path d="M135 32C155 31 169 34 168 44C166 56 140 67 108 75C134 65 154 55 156 44C157 37 148 34 135 32Z" fill="url(#redGrad2)"/>
+                    
+                    <!-- Bottom Blue Swoosh -->
+                    <path d="M46 54C42 62 45 69 54 71C80 76 118 65 138 51C115 62 80 69 58 64C50 62 47 58 46 54Z" fill="url(#blueGrad2)"/>
+
+                    <!-- SM Serif Text -->
+                    <text x="80" y="53" fill="#111111" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="33" letter-spacing="0.5">SM</text>
+                    
+                    <!-- ASIA Sans-Serif Bold Text -->
+                    <text x="176" y="52" fill="#111111" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="23" letter-spacing="1">ASIA</text>
+                    
+                    <!-- Bottom Company Name -->
+                    <text x="4" y="88" fill="#111111" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="14.2" letter-spacing="0.1">SM Asia Corporation Co.,Ltd</text>
+                </svg>
+            </a>
+
+            <div class="hidden md:flex items-center space-x-8 text-sm font-semibold text-slate-600">
+                <a href="#about" class="hover:text-blue-700 transition">About Us</a>
+                <a href="#vision" class="hover:text-blue-700 transition">Mission & Vision</a>
+                <a href="#products" class="hover:text-blue-700 transition">Products & Solutions</a>
+                <a href="#contact" class="hover:text-blue-700 transition">Contact</a>
+            </div>
+
+            <div class="flex items-center gap-3">
+                <span class="hidden sm:inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200">
+                    <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                    3CX Live Support Online
+                </span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-pattern text-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 lg:py-32 relative z-10">
+            <div class="max-w-3xl">
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-blue-300 text-xs font-semibold tracking-wide uppercase mb-6">
+                    <i class="fa-solid fa-shield-halved text-red-400"></i>
+                    SM Asia Corporation Co.,Ltd • Est. 2015
+                </div>
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.15] mb-6">
+                    Smarter Our Capturing, <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 via-sky-300 to-red-400">Greater Your Communication</span>
+                </h1>
+                <p class="text-lg sm:text-xl text-slate-300 leading-relaxed mb-10 max-w-2xl">
+                    Nationwide trusted system integrator and authorized distributor delivering progressive enterprise networking, security, and M&E technology solutions across Myanmar.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#products" class="px-7 py-3.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-semibold text-sm shadow-lg shadow-blue-600/30 transition flex items-center gap-2">
+                        Explore Solutions <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="px-7 py-3.5 rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 text-white font-semibold text-sm transition">
+                        Contact Our Team
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Us Section -->
+    <section id="about" class="py-20 bg-white border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-5">
+                    <div class="p-8 rounded-2xl bg-gradient-to-br from-slate-900 to-blue-950 text-white shadow-xl relative overflow-hidden">
+                        <div class="absolute -right-8 -bottom-8 w-40 h-40 rounded-full bg-blue-500/20 blur-2xl"></div>
+                        <p class="text-blue-400 font-bold text-sm uppercase tracking-wider mb-2">Since 15th January 2015</p>
+                        <h3 class="text-2xl font-bold mb-4">Yangon's Trusted System Integrator</h3>
+                        <p class="text-slate-300 text-sm leading-relaxed mb-6">
+                            Headquartered in the center of Yangon, empowering both SMEs and Big Corporations with world-class hardware and reliable day-to-day operational support.
+                        </p>
+                        <div class="grid grid-cols-2 gap-4 pt-4 border-t border-white/10">
+                            <div>
+                                <div class="text-2xl font-extrabold text-white">10+</div>
+                                <div class="text-xs text-slate-400">Core ELV & IT Systems</div>
+                            </div>
+                            <div>
+                                <div class="text-2xl font-extrabold text-blue-400">24/7</div>
+                                <div class="text-xs text-slate-400">Enterprise Support</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:col-span-7">
+                    <span class="text-blue-600 font-bold text-sm uppercase tracking-wider">About Us</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-2 mb-6">
+                        Boosting Business Performance Through Progressive Technology
+                    </h2>
+                    <p class="text-slate-600 text-lg leading-relaxed mb-6">
+                        SM Asia was established on <strong>15th of January 2015</strong> in the center of Yangon, Myanmar. The company is the authorized distributor and system integrator of well known brands which value on boosting the performance of various business sectors.
+                    </p>
+                    <p class="text-slate-600 text-lg leading-relaxed">
+                        SM Asia mainly focus to be the nationwide trusted partners by introducing the progressive new technology and by keeping an eye on updated solutions in this emerging market.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Vision Section -->
+    <section id="vision" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-red-600 font-bold text-sm uppercase tracking-wider">Our Purpose</span>
+                <h2 class="text-3xl font-extrabold text-slate-900 mt-2">Mission & Vision</h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white p-8 sm:p-10 rounded-2xl border border-slate-200/80 shadow-sm card-hover">
+                    <div class="w-12 h-12 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center text-xl mb-6">
+                        <i class="fa-solid fa-bullseye"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-slate-900 mb-4">Our Mission</h3>
+                    <ul class="space-y-4 text-slate-600">
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-circle-check text-blue-600 mt-1"></i>
+                            <span>To provide customers technologically advanced equipment and services to improve business networking, connectivity, and security.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-circle-check text-blue-600 mt-1"></i>
+                            <span>To support all M&E in day to day operations of businesses in Myanmar.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="bg-white p-8 sm:p-10 rounded-2xl border border-slate-200/80 shadow-sm card-hover">
+                    <div class="w-12 h-12 rounded-xl bg-red-50 text-red-600 flex items-center justify-center text-xl mb-6">
+                        <i class="fa-solid fa-eye"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-slate-900 mb-4">Our Vision</h3>
+                    <p class="text-slate-600 leading-relaxed text-lg">
+                        To be a leading provider of technology based equipment and services that are advantageous for not only SMEs but also for Big Corporations.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products & Services Grid -->
+    <section id="products" class="py-20 bg-white border-t border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-4">
+                <div>
+                    <span class="text-blue-600 font-bold text-sm uppercase tracking-wider">Products Available</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-2">Enterprise Systems & Solutions</h2>
+                </div>
+                <p class="text-slate-500 text-sm max-w-md">
+                    End-to-end supply, installation, and maintenance for commercial buildings, hospitals, hotels, and corporate offices.
+                </p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-5">
+                <div class="p-6 rounded-2xl bg-slate-50 hover:bg-blue-600 group border border-slate-200/70 card-hover">
+                    <div class="w-11 h-11 rounded-xl bg-blue-100 text-blue-600 group-hover:bg-white/20 group-hover:text-white flex items-center justify-center text-lg mb-4 transition">
+                        <i class="fa-solid fa-phone-volume"></i>
+                    </div>
+                    <h3 class="font-bold text-slate-900 group-hover:text-white transition">Telecommunication System</h3>
+                    <p class="text-xs text-slate-500 group-hover:text-blue-100 mt-2 transition">IP PBX, VoIP & Enterprise Telephony</p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-slate-50 hover:bg-blue-600 group border border-slate-200/70 card-hover">
+                    <div class="w-11 h-11 rounded-xl bg-blue-100 text-blue-600 group-hover:bg-white/20 group-hover:text-white flex items-center justify-center text-lg mb-4 transition">
+                        <i class="fa-solid fa-network-wired"></i>
+                    </div>
+                    <h3 class="font-bold text-slate-900 group-hover:text-white transition">Network / CCTV System</h3>
+                    <p class="text-xs text-slate-500 group-hover:text-blue-100 mt-2 transition">Structured Cabling, Switching & Surveillance</p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-slate-50 hover:bg-blue-600 group border border-slate-200/70 card-hover">
+                    <div class="w-11 h-11 rounded-xl bg-red-100 text-red-600 group-hover:bg-white/20 group-hover:text-white flex items-center justify-center text-lg mb-4 transition">
+                        <i class="fa-solid fa-fire-extinguisher"></i>
+                    </div>
+                    <h3 class="font-bold text-slate-900 group-hover:text-white transition">Fire Alarm System</h3>
+                    <p class="text-xs text-slate-500 group-hover:text-blue-100 mt-2 transition">Addressable & Conventional Detection</p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-slate-50 hover:bg-blue-600 group border border-slate-200/70 card-hover">
+                    <div class="w-11 h-11 rounded-xl bg-blue-100 text-blue-600 group-hover:bg-white/20 group-hover:text-white flex items-center justify-center text-lg mb-4 transition">
+                        <i class="fa-solid fa-bullhorn"></i>
+                    </div>
+                    <h3 class="font-bold text-slate-900 group-hover:text-white transition">Public Addressing System</h3>
+                    <p class="text-xs text-slate-500 group-hover:text-blue-100 mt-2 transition">PA Sound & Emergency Voice Evacuation</p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-slate-50 hover:bg-blue-600 group border border-slate-200/70 card-hover">
+                    <div class="w-11 h-11 rounded-xl bg-blue-100 text-blue-600 group-hover:bg-white/20 group-hover:text-white flex items-center justify-center text-lg mb-4 transition">
+                        <i class="fa-solid fa-microphone-lines"></i>
+                    </div>
+                    <h3 class="font-bold text-slate-900 group-hover:text-white transition">Digital Conferencing System</h3>
+                    <p class="text-xs text-slate-500 group-hover:text-blue-100 mt-2 transition">Boardroom Audio & Discussion Units</p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-slate-50 hover:bg-blue-600 group border border-slate-200/70 card-hover">
+                    <div class="w-11 h-11 rounded-xl bg-blue-100 text-blue-600 group-hover:bg-white/20 group-hover:text-white flex items-center justify-center text-lg mb-4 transition">
+                        <i class="fa-solid fa-video"></i>
+                    </div>
+                    <h3 class="font-bold text-slate-900 group-hover:text-white transition">Video Conferencing System</h3>
+                    <p class="text-xs text-slate-500 group-hover:text-blue-100 mt-2 transition">HD Hybrid Meeting & Collaboration</p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-slate-50 hover:bg-blue-600 group border border-slate-200/70 card-hover">
+                    <div class="w-11 h-11 rounded-xl bg-blue-100 text-blue-600 group-hover:bg-white/20 group-hover:text-white flex items-center justify-center text-lg mb-4 transition">
+                        <i class="fa-solid fa-id-card-clip"></i>
+                    </div>
+                    <h3 class="font-bold text-slate-900 group-hover:text-white transition">Access Control System</h3>
+                    <p class="text-xs text-slate-500 group-hover:text-blue-100 mt-2 transition">Biometric, RFID & Door Security</p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-slate-50 hover:bg-blue-600 group border border-slate-200/70 card-hover">
+                    <div class="w-11 h-11 rounded-xl bg-blue-100 text-blue-600 group-hover:bg-white/20 group-hover:text-white flex items-center justify-center text-lg mb-4 transition">
+                        <i class="fa-solid fa-tv"></i>
+                    </div>
+                    <h3 class="font-bold text-slate-900 group-hover:text-white transition">MATV / IP TV System</h3>
+                    <p class="text-xs text-slate-500 group-hover:text-blue-100 mt-2 transition">Hospitality & Commercial TV Distribution</p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-slate-50 hover:bg-blue-600 group border border-slate-200/70 card-hover">
+                    <div class="w-11 h-11 rounded-xl bg-red-100 text-red-600 group-hover:bg-white/20 group-hover:text-white flex items-center justify-center text-lg mb-4 transition">
+                        <i class="fa-solid fa-bed-pulse"></i>
+                    </div>
+                    <h3 class="font-bold text-slate-900 group-hover:text-white transition">Nurse Call System</h3>
+                    <p class="text-xs text-slate-500 group-hover:text-blue-100 mt-2 transition">Healthcare & Hospital Ward Communication</p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-slate-50 hover:bg-blue-600 group border border-slate-200/70 card-hover">
+                    <div class="w-11 h-11 rounded-xl bg-blue-100 text-blue-600 group-hover:bg-white/20 group-hover:text-white flex items-center justify-center text-lg mb-4 transition">
+                        <i class="fa-solid fa-square-parking"></i>
+                    </div>
+                    <h3 class="font-bold text-slate-900 group-hover:text-white transition">Car Park System</h3>
+                    <p class="text-xs text-slate-500 group-hover:text-blue-100 mt-2 transition">Automated Barrier & Parking Management</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Footer Section -->
+    <footer id="contact" class="bg-slate-900 text-slate-300 pt-16 pb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-10 pb-12 border-b border-slate-800">
+                <div>
+                    <h3 class="text-white text-xl font-bold mb-3">SM Asia Corporation Co.,Ltd</h3>
+                    <p class="text-sm text-slate-400 italic mb-4">"Smarter Our Capturing, Greater Your Communication"</p>
+                    <p class="text-xs text-slate-400 leading-relaxed">
+                        Click the chat bubble at the bottom-right corner to connect directly with our 3CX Live Support desk.
+                    </p>
+                </div>
+
+                <div class="md:col-span-2">
+                    <h4 class="text-white font-bold uppercase text-xs tracking-wider mb-4">Contact Info.</h4>
+                    <div class="grid sm:grid-cols-2 gap-6 text-sm">
+                        <div class="flex items-start gap-3">
+                            <i class="fa-solid fa-location-dot text-red-500 mt-1"></i>
+                            <span>No.168, Kyun Shwe Myaing St 2, Thuwanna VIP, Thingangyun Township, Yangon, Myanmar.</span>
+                        </div>
+                        <div class="space-y-3">
+                            <div class="flex items-center gap-3">
+                                <i class="fa-solid fa-phone text-blue-400"></i>
+                                <span>Tel: <a href="tel:09964999664" class="hover:text-white">09964999664</a>, <a href="tel:09972197037" class="hover:text-white">09972197037</a></span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <i class="fa-solid fa-envelope text-blue-400"></i>
+                                <a href="mailto:smasiacorporation@gmail.com" class="hover:text-white">smasiacorporation@gmail.com</a>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <i class="fa-solid fa-globe text-blue-400"></i>
+                                <a href="https://www.sm-myanmar.com" target="_blank" class="hover:text-white">www.sm-myanmar.com</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row justify-between items-center text-xs text-slate-500 gap-4">
+                <p>© 2015 - 2026 SM Asia Corporation Co.,Ltd. </p>
+                <p class="text-slate-400">Powered by 3CX Live Chat Integration</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===================================================================== -->
+    <!-- ဒီနေရာမှာ 3CX Admin Console ကရလာတဲ့ <call-us> Script Code ကို Paste ထည့်ပါ -->
+    <!-- ===================================================================== -->
+
+</body>
+</html>
